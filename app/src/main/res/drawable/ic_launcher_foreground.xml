@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dollar sign icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 L54,28 C47,28.5 42,32.5 42,38 C42,44 47,47 54,48.5 L54,60 C50,59.5 47,57 46,54 L40,56 C42,61 47,64 54,64.5 L54,68 L58,68 L58,64.5 C65,64 70,60 70,54 C70,48 65,45 58,43.5 L58,32 C62,32.5 64,34.5 65,37 L71,35 C69,30 65,27.5 58,27 L58,24 Z M54,44 C49.5,43 46,41.5 46,38 C46,35 49,32.5 54,32 Z M58,48.5 C63,50 66,51.5 66,54.5 C66,58 63,60 58,60.5 Z" />
+</vector>
